@@ -27,7 +27,6 @@ function checkList(shoppingList, homeInventory) {
       itemsOkay.push(name);
     } else {
       itemsNeed.push(name);
-    }
   }
 
   return {
@@ -77,3 +76,8 @@ showInventory(homeInventory);
 const result = checkList(shoppingList, homeInventory);
 
 printResult(result);
+
+
+////////////////////////////////////////////////////////////
+------------------------------------------------------------------
+// 2. Main function to check the list
